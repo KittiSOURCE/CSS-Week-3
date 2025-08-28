@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f0f0f0;
+  text-align: center;
+}
+
+.header {
+  background: #4CAF50;
+  color: white;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* Box model visualization */
+.box {
+  width: 200px;
+  margin: 20px;           /* Red = margin */
+  border: 6px solid #2196F3; /* Blue = border */
+  padding: 20px;          /* Green = padding */
+  background-color: #90ee90; /* Inner padding color */
+  box-sizing: content-box;
+  position: relative;
+}
+
+.box::before {
+  content: "Margin";
+  color: white;
+  background: #ff6f61;
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 5px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.box::after {
+  content: "Border";
+  color: white;
+  background: #2196F3;
+  position: absolute;
+  top: 0;
+  left: -60px;
+  padding: 2px 5px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.content {
+  background: #fff;      /* White = content */
+  padding: 10px;
+  border: 2px dashed #4CAF50; /* Optional: show padding boundary */
+}
+
+.footer {
+  background: #333;
+  color: white;
+  padding: 15px;
+}
